@@ -1,10 +1,12 @@
 import { PotatoVariety } from '../types/variety';
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export const VARIETIES: PotatoVariety[] = [
   {
     id: 'riviera',
     name: 'Riviera',
-    image: '/images/variety-riviera.jpg',
+    image: asset('images/variety-riviera.jpg'),
     program: 'standard',
     segments: ['traditional', 'retail'],
     maturityId: 'very-early',
@@ -67,7 +69,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'agata',
     name: 'Agata',
-    image: '/images/variety-agata.jpg',
+    image: asset('images/variety-agata.jpg'),
     program: 'standard',
     segments: ['retail', 'traditional'],
     maturityId: 'very-early',
@@ -130,7 +132,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'erika',
     name: 'Erika',
-    image: '/images/variety-erika.jpg',
+    image: asset('images/variety-erika.jpg'),
     program: 'standard',
     segments: ['retail', 'traditional'],
     maturityId: 'very-early',
@@ -193,7 +195,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'esmee',
     name: 'Esmee',
-    image: '/images/variety-esmee.jpg',
+    image: asset('images/variety-esmee.jpg'),
     program: 'standard',
     segments: ['retail', 'traditional'],
     maturityId: 'early',
@@ -256,7 +258,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'twister',
     name: 'Twister',
-    image: '/images/variety-twister.jpg',
+    image: asset('images/variety-twister.jpg'),
     program: 'next-generation',
     segments: ['organic', 'retail', 'traditional'],
     maturityId: 'early',
@@ -319,7 +321,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'alouette',
     name: 'Alouette',
-    image: '/images/variety-alouette.jpg',
+    image: asset('images/variety-alouette.jpg'),
     program: 'next-generation',
     segments: ['organic', 'retail', 'traditional'],
     maturityId: 'early',
@@ -382,7 +384,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'evolution',
     name: 'Evolution',
-    image: '/images/variety-evolution.jpg',
+    image: asset('images/variety-evolution.jpg'),
     program: 'standard',
     segments: ['traditional', 'retail'],
     maturityId: 'early',
@@ -445,7 +447,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'manitou',
     name: 'Manitou',
-    image: '/images/variety-manitou.jpg',
+    image: asset('images/variety-manitou.jpg'),
     program: 'standard',
     segments: ['retail', 'traditional', 'processing'],
     maturityId: 'mid-early',
@@ -508,7 +510,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'babylon',
     name: 'Babylon',
-    image: '/images/variety-babylon.jpg',
+    image: asset('images/variety-babylon.jpg'),
     program: 'standard',
     segments: ['processing', 'traditional'],
     maturityId: 'mid-early',
@@ -571,7 +573,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'carolus',
     name: 'Carolus',
-    image: '/images/variety-carolus.jpg',
+    image: asset('images/variety-carolus.jpg'),
     program: 'next-generation',
     segments: ['organic', 'traditional', 'retail'],
     maturityId: 'mid-early',
@@ -634,7 +636,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'picasso',
     name: 'Picasso',
-    image: '/images/variety-picasso.jpg',
+    image: asset('images/variety-picasso.jpg'),
     program: 'original',
     segments: ['traditional', 'retail'],
     maturityId: 'late',
@@ -697,7 +699,7 @@ export const VARIETIES: PotatoVariety[] = [
   {
     id: 'agria',
     name: 'Agria',
-    image: '/images/variety-agria.jpg',
+    image: asset('images/variety-agria.jpg'),
     program: 'original',
     segments: ['processing', 'traditional', 'retail'],
     maturityId: 'late',

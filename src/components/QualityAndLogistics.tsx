@@ -31,7 +31,7 @@ export const QualityAndLogistics: React.FC<QualityAndLogisticsProps> = ({ locale
           <article className="border border-[#DCD9D0] bg-[#F7F6F2] flex flex-col">
             <div className="aspect-[16/10] bg-[#EFECE6] overflow-hidden border-b border-[#DCD9D0]">
               <img
-                src="/images/agrico-rd.jpg"
+                src={`${import.meta.env.BASE_URL}images/agrico-rd.jpg`}
                 alt={t.emCard.title}
                 className="w-full h-full object-cover"
               />
@@ -63,7 +63,7 @@ export const QualityAndLogistics: React.FC<QualityAndLogisticsProps> = ({ locale
           <article className="border border-[#DCD9D0] bg-[#F7F6F2] flex flex-col">
             <div className="aspect-[16/10] bg-[#EFECE6] overflow-hidden border-b border-[#DCD9D0]">
               <img
-                src="/images/cierny-brod-logistics.jpg"
+                src={`${import.meta.env.BASE_URL}images/cierny-brod-logistics.jpg`}
                 alt={t.skCard.title}
                 className="w-full h-full object-cover"
               />

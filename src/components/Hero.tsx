@@ -46,10 +46,10 @@ export const Hero: React.FC<HeroProps> = ({ locale }) => {
           loop
           muted
           playsInline
-          poster="/images/hero-field.jpg"
+          poster={`${import.meta.env.BASE_URL}images/hero-field.jpg`}
           className="absolute inset-0 w-full h-full object-cover"
         >
-          <source src="/video/agrico-hero.mp4" type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}video/agrico-hero.mp4`} type="video/mp4" />
         </video>
 
         {/* Directional Dark-Soil Scrim for High-Contrast Editorial Readability */}
