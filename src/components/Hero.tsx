@@ -69,11 +69,6 @@ export const Hero: React.FC<HeroProps> = ({ locale }) => {
         {/* Foreground Editorial Copy */}
         <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-10 pt-12 pb-28 sm:pt-16 sm:pb-28 lg:py-24 relative z-10 w-full">
           <div className="max-w-[780px]">
-            <div className="inline-flex items-center gap-2.5 bg-[#1A1D1A]/80 border border-white/25 text-[#E5E3DC] font-mono text-[11px] uppercase tracking-[0.12em] px-3.5 py-1.5 mb-6">
-              <span className="w-1.5 h-1.5 bg-[#B63E26] shrink-0" aria-hidden="true" />
-              <span>{t.eyebrow}</span>
-            </div>
-
             <h1 className="m-0">
               <img
                 src={`${import.meta.env.BASE_URL}logo/logo-light.svg`}
