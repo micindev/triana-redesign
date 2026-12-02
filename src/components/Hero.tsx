@@ -37,9 +37,9 @@ export const Hero: React.FC<HeroProps> = ({ locale }) => {
   };
 
   return (
-    <section aria-label={t.tagline}>
+    <section aria-label="TRIANA spol. s r.o. — Say potato, say Agrico">
       {/* Full-Bleed Ambient Video Stage (Agrico Umbrella Architecture) */}
-      <div className="relative overflow-hidden bg-[#1A1D1A] min-h-[540px] sm:min-h-[600px] lg:min-h-[650px] flex items-center">
+      <div className="relative overflow-hidden bg-[#1A1D1A] min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] flex items-center">
         <video
           ref={videoRef}
           autoPlay
@@ -67,24 +67,22 @@ export const Hero: React.FC<HeroProps> = ({ locale }) => {
         />
 
         {/* Foreground Editorial Copy */}
-        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-10 pt-14 pb-24 sm:pt-20 sm:pb-28 lg:py-28 relative z-10 w-full">
+        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-10 pt-12 pb-28 sm:pt-16 sm:pb-28 lg:py-24 relative z-10 w-full">
           <div className="max-w-[780px]">
-            <div className="inline-flex items-center gap-2.5 bg-[#1A1D1A]/80 border border-white/25 text-[#E5E3DC] font-mono text-[11px] uppercase tracking-[0.12em] px-3.5 py-1.5 mb-5">
+            <div className="inline-flex items-center gap-2.5 bg-[#1A1D1A]/80 border border-white/25 text-[#E5E3DC] font-mono text-[11px] uppercase tracking-[0.12em] px-3.5 py-1.5 mb-6">
               <span className="w-1.5 h-1.5 bg-[#B63E26] shrink-0" aria-hidden="true" />
               <span>{t.eyebrow}</span>
             </div>
 
-            <h1 className="font-display font-bold uppercase text-[36px] sm:text-[52px] lg:text-[64px] leading-[0.98] tracking-[-0.025em] text-white">
-              <span className="block">{t.headlineLines[0]}</span>
-              <span className="block">{t.headlineLines[1]}</span>
-              <span className="block text-[#D8E7DC]">{t.headlineLines[2]}</span>
+            <h1 className="m-0">
+              <img
+                src={`${import.meta.env.BASE_URL}logo/logo-light.svg`}
+                alt="Say potato, say Agrico"
+                className="w-[260px] sm:w-[340px] lg:w-[400px] max-w-full h-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
+              />
             </h1>
 
-            <p className="mt-4 font-display font-semibold text-[19px] sm:text-[24px] text-[#F2EFE7] tracking-[-0.01em]">
-              {t.tagline}
-            </p>
-
-            <p className="mt-3 text-[15px] sm:text-[17px] leading-[1.6] text-[#D7DBD6] max-w-[56ch]">
+            <p className="mt-5 text-[15px] sm:text-[17px] leading-[1.6] text-[#D7DBD6] max-w-[56ch]">
               {t.subtitle}
             </p>
 

@@ -82,40 +82,11 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Main Swiss Architectural Navigation Bar */}
       <div className="bg-[#F7F6F2]/95 backdrop-blur-sm border-b border-[#DCD9D0]">
-        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-10 h-16 flex items-center justify-between gap-4">
-          {/* Brand Mark: TRIANA + Agrico Heritage */}
-          <a href="#" className="flex items-center gap-3 shrink-0 group">
-            <svg
-              width="30"
-              height="30"
-              viewBox="0 0 32 32"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true"
-              className="shrink-0"
-            >
-              <rect x="2" y="2" width="12" height="12" rx="1.5" fill="#1E4D32" />
-              <rect x="18" y="2" width="12" height="12" rx="1.5" fill="#DCD9D0" />
-              <rect x="2" y="18" width="12" height="12" rx="1.5" fill="#9A6B2F" />
-              <rect x="18" y="18" width="12" height="12" rx="1.5" fill="#B63E26" />
-            </svg>
-            <div className="flex flex-col leading-none">
-              <div className="flex items-center gap-2">
-                <span className="font-display font-bold text-[19px] tracking-[-0.02em] text-[#1A1D1A]">
-                  TRIANA
-                </span>
-                <span className="font-mono text-[10px] uppercase tracking-wider px-1.5 py-0.5 border border-[#DCD9D0] bg-white text-[#B63E26] font-medium">
-                  × AGRICO
-                </span>
-              </div>
-              <span className="text-[11px] text-[#535852] tracking-tight mt-0.5">
-                spol. s r.o. · Bratislava / Čierny Brod
-              </span>
-            </div>
-          </a>
+        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-10 h-16 flex items-center justify-end lg:grid lg:grid-cols-[1fr_auto_1fr] gap-4">
+          <div className="hidden lg:block" aria-hidden="true" />
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-6 xl:gap-7" aria-label="Hlavná navigácia">
+          {/* Centered Desktop Navigation */}
+          <nav className="hidden lg:flex items-center justify-center gap-6 xl:gap-8" aria-label="Hlavná navigácia">
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -128,7 +99,7 @@ export const Header: React.FC<HeaderProps> = ({
           </nav>
 
           {/* Actions */}
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center justify-end gap-2.5 shrink-0">
             <button
               type="button"
               onClick={onQuickSearch}
